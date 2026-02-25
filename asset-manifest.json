@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/static/css/main.3807c832.css",
-    "main.js": "/static/js/main.05a23a3a.js",
-    "static/js/453.1c674800.chunk.js": "/static/js/453.1c674800.chunk.js",
-    "index.html": "/index.html",
-    "main.3807c832.css.map": "/static/css/main.3807c832.css.map",
-    "main.05a23a3a.js.map": "/static/js/main.05a23a3a.js.map",
-    "453.1c674800.chunk.js.map": "/static/js/453.1c674800.chunk.js.map"
+    "main.css": "/MyApp.github.io/static/css/main.3807c832.css",
+    "main.js": "/MyApp.github.io/static/js/main.058d2eab.js",
+    "static/js/453.1c674800.chunk.js": "/MyApp.github.io/static/js/453.1c674800.chunk.js",
+    "index.html": "/MyApp.github.io/index.html",
+    "main.3807c832.css.map": "/MyApp.github.io/static/css/main.3807c832.css.map",
+    "main.058d2eab.js.map": "/MyApp.github.io/static/js/main.058d2eab.js.map",
+    "453.1c674800.chunk.js.map": "/MyApp.github.io/static/js/453.1c674800.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.3807c832.css",
-    "static/js/main.05a23a3a.js"
+    "static/js/main.058d2eab.js"
   ]
 }
